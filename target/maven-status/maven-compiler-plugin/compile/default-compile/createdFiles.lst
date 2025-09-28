@@ -1,0 +1,4 @@
+com\example\kafka\ConsumerService.class
+com\example\kafka\ProducerService.class
+com\example\kafka\MessageController.class
+com\example\kafka\KafkaExampleApplication.class
